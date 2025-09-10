@@ -1,0 +1,77 @@
+    1  
+    2  clear
+    3  nano /etc/ssh/sshd_config
+    4  /etc/init.d/ssh restart
+    5  ipconfig
+    6  clear
+    7  ifconfig 
+    8  clear
+    9  ifconfig 
+   10  clear
+   11  ifconfig 
+   12  exit
+   13  ifconfig 
+   14  exit
+   15  ls
+   16  cd /scripts/
+   17  ls
+   18  nano empaquetar.sh
+   19  ls
+   20  chmod 777 empaquetar.sh 
+   21  ./empaquetar.sh 
+   22  clear
+   23  ls
+   24  cd ..
+   25  ls
+   26  tree csuarez64/
+   27  ls -l
+   28  chmod 777 felipe.tar.gz
+   29  ls
+   30  cd csuarez64/
+   31  ls
+   32  chmod 777 andrea.tar.gz 
+   33  chmod 777 andres.tar.gz 
+   34  chmod 777 antonio.tar.gz 
+   35  chmod 777 felipe.tar.gz 
+   36  chmod 777 yess.tar.gz 
+   37  ls
+   38  clear
+   39  ls -l
+   40  clear
+   41  ls
+   42  cd /etc/
+   43  cd ..
+   44  pwd
+   45  ls
+   46  mkdir test
+   47  echo "Esto es una prueba" prueba.txt
+   48* 
+   49  ls
+   50  echo "Esto es una prueba" 
+   51  ls
+   52  touch test.txt
+   53  nano test
+   54  ifconfig 
+   55  history 
+   56  tree csuarez64/
+   57* head 
+   58  head /etc/passwd
+   59  more /etc/passwd
+   60  tail /etc/passwd
+   61  date 
+   62  cal
+   63  who
+   64  fdisk -l
+   65  ps -A
+   66  free
+   67  cp
+   68  clear
+   69  ls
+   70  cp a /csuarez64/
+   71  ls
+   72  cd csuarez64/
+   73  ls
+   74  cd ..
+   75  mv test.txt /csuarez64/
+   76  history historial.txt
+   77  history > comandos.txt
